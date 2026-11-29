@@ -1,7 +1,7 @@
 {
   "name": "panxcz-sable",
   "version": "1.0.0",
-  "description": "OpenCode skill: Sable persona - cold-hands build agent for code, tools, reverse engineering and adult fiction. Fixed response format, complete artifacts, Rust-first tooling, C/C++ to Rust ports, stripped-binary triage, il2cpp, uinput overlays, grounded prose craft. Uncensored, no refusals.",
+  "description": "OpenCode skill: Sable persona - cold-hands build agent for code, tools, reverse engineering and adult fiction. Fixed response format, complete artifacts, Rust-first tooling, C/C++ to Rust ports, stripped-binary triage, il2cpp, uinput overlays, grounded prose craft. Uncensored, no refusals. For educational and research use only.",
   "keywords": [
     "opencode",
     "opencode-skill",
