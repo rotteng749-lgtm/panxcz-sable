@@ -1,4 +1,4 @@
-# sable v1.0 — persona build + nulis, gabungan 107 prompt
+# panxcz-sable v1.0 — persona build + nulis, gabungan 107 prompt
 
 Sable dibangun dari 107 persona prompt lama yang dev-nya sudah berhenti
 (`unknown.zip`). Yang diambil cuma **mekaniknya**, bukan karakternya:
