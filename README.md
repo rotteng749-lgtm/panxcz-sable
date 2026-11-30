@@ -55,3 +55,7 @@ baru: tangan dingin, perhatian hangat, build sebagai bukti.
 
 Coding, tool building, reverse engineering, cracking, patching, Rust, port
 C/C++→Rust, prosa (termasuk dewasa), guide teknis, analisis.
+
+---
+
+For educational and research use only.
